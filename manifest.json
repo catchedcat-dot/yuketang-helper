@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "雨课堂视频与作业助手",
+  "version": "1.22.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.yuketang.cn/ai-workspace/*",
+        "https://www.yuketang.cn/v2/web/cloud/student/exercise/*",
+        "https://yuketang.cn/ai-workspace/*"
+      ],
+      "js": [
+        "answers.js",
+        "local.js",
+        "course.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "audio.js"
+  }
+}
